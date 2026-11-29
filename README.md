@@ -45,16 +45,6 @@ Lo faccio con il mio marchio **[Delta Code](https://dctech.it)**: AI applicata e
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### 📂 Progetti in evidenza
-
-| Progetto | Cosa fa | Stack |
-| --- | --- | --- |
-| [**tia-discord-bot**](https://github.com/alessiodicomo/tia-discord-bot) | Bot Discord che monitora l'arbitraggio TIA/stTIA tra Osmosis e Stride e avvisa quando il profitto supera una soglia | Python · discord.py · aiohttp |
-| [**oasiverde**](https://github.com/alessiodicomo/oasiverde) | Landing page per un'attività di allestimenti estivi ed eventi outdoor | Next.js 16 · React 19 · Tailwind 4 |
-| [**vecchio**](https://github.com/alessiodicomo/vecchio) | Landing page di Di Como PRO, servizio di bot WhatsApp per PMI | HTML · CSS |
-
-Molti progetti per clienti sono in repository privati.
-
 ### 📫 Contatti
 
 Hai un progetto in mente? Scrivimi dal sito **[dctech.it](https://dctech.it)**.
