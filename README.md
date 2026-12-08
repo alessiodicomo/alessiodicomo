@@ -1,50 +1,63 @@
 <h2 align="center">Ciao, sono Alessio 👋</h2>
 
 <p align="center">
-  <b>Web developer</b> · siti, web app e automazioni per piccole e medie imprese
+  <b>Sviluppatore software e AI</b> · siti, gestionali su misura, automazioni e modelli per piccole e medie imprese
 </p>
 
 <p align="center">
   <a href="https://dctech.it"><img src="https://img.shields.io/badge/Delta_Code-dctech.it-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Delta Code"></a>
+  <a href="https://huggingface.co/alessiodicomo"><img src="https://img.shields.io/badge/Hugging_Face-alessiodicomo-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
 </p>
 
 ---
 
-### 🚀 Cosa faccio
+### Cosa faccio
 
-- 🌐 **Siti e web app su misura**, veloci e curati su mobile, con Next.js, TypeScript e Tailwind CSS
-- 🤖 **Bot e automazioni**: bot WhatsApp per rispondere ai clienti, bot Discord, integrazioni con l'AI
-- ☁️ **Deploy e hosting** su Vercel, con dominio, SEO di base e performance sistemati
-- 🏪 Lavoro soprattutto per **PMI e professionisti**: ristoranti, studi professionali, attività locali
+- **Siti e web app** per attività italiane, veloci su telefono e in regola (P.IVA, cookie, accessibilità)
+- **Gestionali su misura**: magazzino, ordini, preventivi, fatture elettroniche, CRM
+- **Automazioni e AI**: classificazione della posta, bot WhatsApp, agenti e server MCP, modelli addestrati sui dati dell'azienda
 
-Lo faccio con il mio marchio **[Delta Code](https://dctech.it)**: AI applicata e soluzioni IT per le PMI.
+Lo faccio con il mio marchio **[Delta Code](https://dctech.it)**.
 
-### 🛠️ Strumenti
+### Skill di design per agenti di programmazione
 
-**Frontend**
+Quattro skill per Claude Code (e Codex, Cursor, Gemini CLI), scritte in italiano e pensate per il mercato italiano. Si installano con due comandi.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+| Skill | Che cosa fa |
+|---|---|
+| [**bottega**](https://github.com/alessiodicomo/bottega) | Archivio di design per i siti delle attività italiane: da una frase al brief con settore, stile, palette con contrasti WCAG, caratteri, sezioni e obblighi |
+| [**sartoria**](https://github.com/alessiodicomo/sartoria) | Critica e rifinitura su misura delle interfacce: `misura`, `rifinisci`, `osa`, `smorza`, `asciuga`... con misure prese dal codice |
+| [**senzafronzoli**](https://github.com/alessiodicomo/senzafronzoli) | Toglie da interfacce e testi l'aspetto «fatto con l'AI»: gradienti viola, glow, emoji, frasi fatte italiane |
+| [**cruscotto**](https://github.com/alessiodicomo/cruscotto) | Interfacce per gestionali: componenti, numeri chiave con formule, flussi di stato, prototipi navigabili generati da JSON |
 
-**Backend e automazioni**
+### Progetti open source
+
+| Progetto | |
+|---|---|
+| [**fatturakit**](https://github.com/alessiodicomo/fatturakit) | Fattura elettronica italiana senza scarti: crea, valida con i controlli dello SDI, legge i .p7m. Libreria Python, CLI e server MCP |
+| [**catchup**](https://github.com/alessiodicomo/catchup) | Silenzia i gruppi WhatsApp e leggi il riassunto: decisioni, date, domande per te, vocali trascritti. Qualsiasi LLM, in locale |
+| [**antitruffa**](https://github.com/alessiodicomo/antitruffa) | Bot WhatsApp che riconosce le truffe e avvisa la famiglia. Regole trasparenti, AI facoltativa |
+| [**oasiverde**](https://github.com/alessiodicomo/oasiverde) | Sito di un'attività di allestimenti estivi ed eventi. Next.js 16, React 19, Tailwind CSS 4 |
+
+### AI e modelli
+
+Su [Hugging Face](https://huggingface.co/alessiodicomo) ci sono i modelli addestrati nei corsi ufficiali (Deep Reinforcement Learning, Audio, Agents): PPO, DQN e REINFORCE su ambienti Gymnasium e Unity, Whisper e AST rifiniti su dataset audio, SpeechT5 per la sintesi vocale.
+
+### Strumenti
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Discord](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_bot-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-
-**Deploy e strumenti**
-
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API_e_MCP-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-### 📫 Contatti
+### Contatti
 
 Hai un progetto in mente? Scrivimi dal sito **[dctech.it](https://dctech.it)**.
