@@ -39,9 +39,15 @@ Quattro skill per Claude Code (e Codex, Cursor, Gemini CLI), scritte in italiano
 | [**antitruffa**](https://github.com/alessiodicomo/antitruffa) | Bot WhatsApp che riconosce le truffe e avvisa la famiglia. Regole trasparenti, AI facoltativa |
 | [**oasiverde**](https://github.com/alessiodicomo/oasiverde) | Sito di un'attività di allestimenti estivi ed eventi. Next.js 16, React 19, Tailwind CSS 4 |
 
-### AI e modelli
+### Gestionali, dati e modelli
 
-Su [Hugging Face](https://huggingface.co/alessiodicomo) ci sono i modelli addestrati nei corsi ufficiali (Deep Reinforcement Learning, Audio, Agents): PPO, DQN e REINFORCE su ambienti Gymnasium e Unity, Whisper e AST rifiniti su dataset audio, SpeechT5 per la sintesi vocale.
+| Progetto | |
+|---|---|
+| [**banco**](https://github.com/alessiodicomo/banco) · [demo](https://alessiodicomo.github.io/banco/) | Gestionale di magazzino e ordini nel browser: giacenze dai movimenti, impegnato, riordino per fornitore, DDT, CSV per Excel |
+| [**posta-smistata**](https://github.com/alessiodicomo/posta-smistata) | Classificazione delle email di una PMI in 10 categorie, con regole trasparenti per urgenza e truffe; TF-IDF e DistilBERT italiano a confronto su email mai viste |
+| [**previsioni-pmi**](https://github.com/alessiodicomo/previsioni-pmi) | Punteggio dei contatti commerciali con regole leggibili in italiano e previsione delle vendite con punto di riordino |
+
+Su [Hugging Face](https://huggingface.co/alessiodicomo): il dataset [posta-pmi-it](https://huggingface.co/datasets/alessiodicomo/posta-pmi-it), i modelli [posta-smistata-distilbert-it](https://huggingface.co/alessiodicomo/posta-smistata-distilbert-it), [posta-smistata-tfidf-it](https://huggingface.co/alessiodicomo/posta-smistata-tfidf-it) e [punteggio-contatti-pmi](https://huggingface.co/alessiodicomo/punteggio-contatti-pmi), più i modelli addestrati nei corsi ufficiali (Deep Reinforcement Learning, Audio, Agents).
 
 ### Strumenti
 
